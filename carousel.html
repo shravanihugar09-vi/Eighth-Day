@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automatic Image Slider</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .carousel-item img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container mt-5">
+
+        <h2 class="text-center mb-4">Automatic Image Slider</h2>
+
+        <div id="mycarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2000">
+
+            <!-- Images -->
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="https://picsum.photos/id/1015/1200/600"
+                         class="d-block"
+                         alt="Nature">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://picsum.photos/id/1018/1200/600"
+                         class="d-block"
+                         alt="Mountain">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://picsum.photos/id/1019/1200/600"
+                         class="d-block"
+                         alt="Forest">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://picsum.photos/id/1020/1200/600"
+                         class="d-block"
+                         alt="Landscape">
+                </div>
+
+            </div>
+
+            <!-- Previous Button -->
+            <button class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#mycarousel"
+                    data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <!-- Next Button -->
+            <button class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#mycarousel"
+                    data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
